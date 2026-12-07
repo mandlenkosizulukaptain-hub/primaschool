@@ -1,0 +1,16 @@
+generator client {
+  provider = "prisma-client"
+  output   = "./generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model students {
+  student_id Int     @id
+  first_name String? @db.VarChar(50)
+  surname    String? @db.VarChar(50)
+  age        Int?
+  email      String? @db.VarChar(100)
+}
