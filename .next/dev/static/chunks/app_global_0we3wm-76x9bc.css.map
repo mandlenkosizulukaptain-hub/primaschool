@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/nkosi/primaschool/app/global.css"],"sourcesContent":["body {margin: 0;\r\n     padding: 30px;\r\n    font-family: arial, sans-serif;\r\nbackground-color: #f4f4f4}\r\n\r\nmain {max-width: 700px;\r\n    margin:  auto;\r\n    background-color: #fff;\r\n    padding: 25px;\r\n    border-radius: 10px\r\n}\r\ninput {\r\n    display: block;\r\n    width: 95%;\r\n    padding: 10px;\r\n    margin-bottom: 10px 0;\r\n}"],"names":[],"mappings":"AAAA;;;;;;;AAKA;;;;;;;;AAMA"}}]
-}

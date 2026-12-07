@@ -1,5 +1,13 @@
-node_modules
-# Keep environment variables out of version control
-.env
+# Dependencies
+node_modules/
 
+# Next.js generated files
+.next/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Generated Prisma client
 /prisma/generated/prisma
